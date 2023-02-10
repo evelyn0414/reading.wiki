@@ -8,7 +8,7 @@
 
 **FD and FAug** — [Communication-Efficient On-Device Machine Learning: Federated Distillation and Augmentation under Non-IID Private Data](https://arxiv.org/pdf/1811.11479.pdf)
 * FAug does data augmentation by running a GAN to locally reproduce the data samples of all devices (require uploading local samples)
-* FD exchanges not the model parameters but the model output, and see mean model output as teacher's output
+* FD exchanges not the model parameters but the per-label model output, and see mean model output as teacher's output for distillation
 
 #### Fairness
 **q-FedAvg** — [Fair Resource Allocation in Federated Learning](https://arxiv.org/pdf/1905.10497.pdf) | [code](https://github.com/litian96/fair_flearn)
