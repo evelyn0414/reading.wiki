@@ -3,7 +3,7 @@
 #### Improve heterogeneity issues (Non-IID)
 
 **FedProx** — [Federated Optimization in Heterogeneous Networks](https://proceedings.mlsys.org/paper/2020/hash/38af86134b65d0f10fe33d30dd76442e-Abstract.html) MLsys 2020 | [code](https://github.com/litian96/FedProx)
- * Statistical Heterogeneity: add regularization to limit the impact of heterogeneous local updates
+ * Statistical Heterogeneity: add regularization in objective to limit the impact of heterogeneous local updates
    * $\mu=0$ previous, $\mu > 0$ regularized
  * System Heterogeneity: incorporate partial updates instead of dropping stragglers
 
@@ -12,7 +12,7 @@
 
 #### Fairness
 **q-FedAvg** — [Fair Resource Allocation in Federated Learning](https://arxiv.org/pdf/1905.10497.pdf) | [code](https://github.com/litian96/fair_flearn)
-* q tunes the amount of fairness: $q=0$ -> previous, $q=\infty$ -> maximum fairness
+* q in objective tunes the amount of fairness: $q=0$ -> previous, $q=\infty$ -> maximum fairness
 
 #### Asynchronous
 **FedBuff** — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
