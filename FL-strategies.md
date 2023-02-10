@@ -12,7 +12,7 @@
 
 #### Fairness
 **q-FedAvg** — [Fair Resource Allocation in Federated Learning](https://arxiv.org/pdf/1905.10497.pdf) | [code](https://github.com/litian96/fair_flearn)
-* $q=0$ previous, $q=\infty$ maximum fairness
+* q tunes the amount of fairness: $q=0$ -> previous, $q=\infty$ -> maximum fairness
 
 #### Asynchronous
 **FedBuff** — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
