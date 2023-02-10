@@ -21,6 +21,9 @@ ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human
 
 Fed-health — [Fed-health: A federated transfer learning framework for wearable healthcare](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9076082)
 
+#### Multi-Task Learning
+**MOCHA** — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
+
 ### Personalized-aggregation-based pFL (cross-silo)
 
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
