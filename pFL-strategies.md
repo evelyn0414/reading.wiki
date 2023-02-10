@@ -1,22 +1,22 @@
 FedBN — [FedBN: Federated Learning on non-IID Features via Local Batch Normalization](https://openreview.net/forum?id=6YEQUn0QICG) ICLR 2021
 
-FedAP
+FedAP — [FedAP: Adaptive Personalization in Federated Learning for Non-IID Data](https://arxiv.org/pdf/2112.00734.pdf)
 
 Clustered FL 
 
-## Regularization-based pFL
+### Regularization-based pFL
 
 pFedMe — [Personalized Federated Learning with Moreau Envelopes](https://papers.nips.cc/paper/2020/hash/f4f1f13c8289ac1b1ee0ff176b56fc60-Abstract.html) NeurIPS 2020
 
 Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021
 
-## Personalized-aggregation-based pFL (cross-silo)
+### Personalized-aggregation-based pFL (cross-silo)
 
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
 APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
 
-## Feature (representation) -based pFL
+### Feature (representation) -based pFL
 
 FedPer — [Federated Learning with Personalization Layers](https://arxiv.org/pdf/1912.00818.pdf)
 
