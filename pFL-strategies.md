@@ -49,7 +49,7 @@ FedFomo — [Personalized Federated Learning with First Order Model Optimization
 * client download multiple models from server and approximate weights for aggregation
 
 FedPHP — [FedPHP: Federated Personalization with Inherited Private Models](https://link.springer.com/chapter/10.1007/978-3-030-86486-6_36) ECML PKDD 2021
-* use temporal ensembling of a client' historical personalized models to supervise the personalization process in the next global round
+* use temporal ensembling (?) of a client' historical personalized models to supervise the personalization process in the next global round
 
 FedAMP — [Personalized **Cross-Silo** Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
