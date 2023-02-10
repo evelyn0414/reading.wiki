@@ -1,7 +1,7 @@
 ### Healthcare 
-[Federated learning in medicine: facilitating multi‐institutional collaborations without sharing patient data](https://link.springer.com/content/pdf/10.1038/s41598-020-69250-1.pdf) scientific reports 2020
+[Federated learning in medicine: facilitating multi‐institutional collaborations without sharing patient data](https://link.springer.com/content/pdf/10.1038/s41598-020-69250-1.pdf) Scientific Reports 2020
 
-[Federated learning for predicting clinical outcomes in patients with COVID-19](https://www.nature.com/articles/s41591-021-01506-3) nature medicine 2021
+[Federated learning for predicting clinical outcomes in patients with COVID-19](https://www.nature.com/articles/s41591-021-01506-3) Nature Medicine 2021
 
 ### Mobility
 
