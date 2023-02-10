@@ -1,0 +1,7 @@
+FedAvg
+
+FedProx
+
+FedAdam
+
+MOCHA
