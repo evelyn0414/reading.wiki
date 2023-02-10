@@ -8,7 +8,7 @@ Clustered FL
 
 pFedMe — [Personalized Federated Learning with Moreau Envelopes](https://papers.nips.cc/paper/2020/hash/f4f1f13c8289ac1b1ee0ff176b56fc60-Abstract.html) NeurIPS 2020
 
-Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021
+Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021 [code](https://github.com/litian96/ditto)
 
 ### Personalized-aggregation-based pFL (cross-silo)
 
