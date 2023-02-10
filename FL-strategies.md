@@ -14,9 +14,9 @@ FD and FAug — [Communication-Efficient On-Device Machine Learning: Federated D
 **q-FedAvg** — [Fair Resource Allocation in Federated Learning](https://arxiv.org/pdf/1905.10497.pdf) | [code](https://github.com/litian96/fair_flearn)
 * q in objective tunes the amount of fairness: $q=0$ -> previous, $q=\infty$ -> maximum fairness
 
-### Scaling and communication
+### Communication
 **FedBuff** — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
-* Buffered Asynchronous Aggregation, Buffer Size = K
+* Buffered Asynchronous Aggregation for scaling and system efficiency, Buffer Size = K
 
 ### Optimization
 
