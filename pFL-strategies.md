@@ -29,13 +29,13 @@ MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 
 ### Personalized-aggregation-based pFL (cross-silo)
 
+APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.13461.pdf)
+
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
 APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
 
 ### Feature (representation) -based pFL
-
-APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.13461.pdf)
 
 FedPer — [Federated Learning with Personalization Layers](https://arxiv.org/pdf/1912.00818.pdf)
 
