@@ -1,7 +1,6 @@
 **FedAvg** — [Communication-Efficient Learning of Deep Networks from Decentralized Data](http://proceedings.mlr.press/v54/mcmahan17a.html) Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas, AISTATS 2017: 1273-1282
 
-***
-#### Improve heterogeneity issues (Non-IID)
+#### * Improve heterogeneity issues (Non-IID) *
 
 **FedProx** — [Federated Optimization in Heterogeneous Networks](https://proceedings.mlsys.org/paper/2020/hash/38af86134b65d0f10fe33d30dd76442e-Abstract.html) MLsys 2020
  * Statistical Heterogeneity: add regularization to limit the impact of heterogeneous local updates
