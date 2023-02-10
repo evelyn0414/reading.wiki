@@ -18,7 +18,7 @@
 
 #### Asynchronous
 **FedBuff** — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
-* Buffered Asynchronous Aggregation, Buffer Size = $k$
+* Buffered Asynchronous Aggregation, Buffer Size = K
 
 #### Optimization
 
