@@ -1,3 +1,7 @@
+
+![](https://pic2.zhimg.com/80/v2-aa0e4e1b0311cad2eedca3c18aed3a4d_1440w.jpg)
+
+
 FedBN — [FedBN: Federated Learning on non-IID Features via Local Batch Normalization](https://openreview.net/forum?id=6YEQUn0QICG) ICLR 2021
 
 FedAP — [FedAP: Adaptive Personalization in Federated Learning for Non-IID Data](https://arxiv.org/pdf/2112.00734.pdf)
