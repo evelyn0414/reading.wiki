@@ -1,4 +1,4 @@
-**FedAvg** — [Communication-Efficient Learning of Deep Networks from Decentralized Data](http://proceedings.mlr.press/v54/mcmahan17a.html) Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas, AISTATS 2017: 1273-1282
+**FedAvg** — Brendan McMahan, Eider Moore, Daniel Ramage, Seth Hampson, Blaise Agüera y Arcas. Communication-Efficient Learning of Deep Networks from Decentralized Data. AISTATS 2017: 1273-1282 [paper](http://proceedings.mlr.press/v54/mcmahan17a.html)
 
 #### Improve heterogeneity issues (Non-IID)
 
