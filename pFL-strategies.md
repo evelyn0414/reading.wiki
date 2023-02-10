@@ -36,6 +36,8 @@ APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.1
 * three models for each client: global, local and personalized mixture of global and local models with an $\alpha$
 * adaptively update the alpha using gradient descent | [code](https://github.com/MLOPTPSU/FedTorch/blob/b58da7408d783fd426872b63fbe0c0352c7fa8e4/fedtorch/comms/utils/flow_utils.py#L240)
 
+FedALA — [FedALA: Adaptive Local Aggregation for Personalized Federated Learning](https://arxiv.org/pdf/2212.01197.pdf) | [code](https://github.com/TsingZ0/FedALA)
+* 
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
 APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
