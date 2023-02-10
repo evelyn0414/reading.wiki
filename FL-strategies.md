@@ -2,7 +2,7 @@
 
 #### Improve heterogeneity issues (Non-IID)
 
-<details><summary>**FedProx** — [Federated Optimization in Heterogeneous Networks](https://proceedings.mlsys.org/paper/2020/hash/38af86134b65d0f10fe33d30dd76442e-Abstract.html) MLsys 2020 | [code](https://github.com/litian96/FedProx)<summary>
+<details><summary> **FedProx** — [Federated Optimization in Heterogeneous Networks](https://proceedings.mlsys.org/paper/2020/hash/38af86134b65d0f10fe33d30dd76442e-Abstract.html) MLsys 2020 | [code](https://github.com/litian96/FedProx)</summary>
  * Statistical Heterogeneity: add regularization in objective to limit the impact of heterogeneous local updates, $\mu=0$ previous, $\mu > 0$ regularized
  * System Heterogeneity: incorporate partial updates instead of dropping stragglers
 </details>
