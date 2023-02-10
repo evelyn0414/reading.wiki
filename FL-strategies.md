@@ -24,7 +24,10 @@ q-FedAvg — [Fair Resource Allocation in Federated Learning](https://arxiv.org/
 ### Asynchronous
 FedBuff — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
 
-### Others
-FedAdam
+### Optimization
 
-MOCHA
+[Adaptive Federated Optimization](https://arxiv.org/abs/2003.00295v5)
+FedAdam — [Adaptive Federated Optimization using Adam (FedAdam)](https://arxiv.org/abs/2003.00295)
+
+### Multi-Task Learning
+MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
