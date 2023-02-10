@@ -33,6 +33,8 @@ MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 ### Personalized-aggregation-based pFL (cross-silo)
 
 APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.13461.pdf)
+* three models for each client: global, local and personalized mixture of global and local models with an $\alpha$
+* adaptively update the alpha using gradient descent [code](# https://github.com/MLOPTPSU/FedTorch/blob/b58da7408d783fd426872b63fbe0c0352c7fa8e4/fedtorch/comms/utils/flow_utils.py#L240)
 
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
