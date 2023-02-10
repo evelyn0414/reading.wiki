@@ -20,8 +20,6 @@ FedBuff — [Federated Learning with Buffered Asynchronous Aggregation](https://
 
 ### Optimization
 
-[Adaptive Federated Optimization](https://arxiv.org/pdf/2003.00295v5.pdf)
-
-FedAdam — [Adaptive Federated Optimization using Adam (FedAdam)](https://arxiv.org/pdf/2003.00295v5.pdf)
-
+FedOpt — [Adaptive Federated Optimization](https://arxiv.org/pdf/2003.00295v5.pdf)
+* FedAdam, FedYogi and FedAdagrad
 
