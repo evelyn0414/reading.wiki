@@ -35,6 +35,8 @@ APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federate
 
 ### Feature (representation) -based pFL
 
+APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.13461.pdf)
+
 FedPer — [Federated Learning with Personalization Layers](https://arxiv.org/pdf/1912.00818.pdf)
 
 FedRep — [Exploiting Shared Representations for Personalized Federated Learning](http://proceedings.mlr.press/v139/collins21a.html) ICML 2021
