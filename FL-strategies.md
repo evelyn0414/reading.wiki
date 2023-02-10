@@ -18,10 +18,12 @@
 
 #### Asynchronous
 **FedBuff** — [Federated Learning with Buffered Asynchronous Aggregation](https://proceedings.mlr.press/v151/nguyen22b/nguyen22b.pdf)
+* Buffered Asynchronous Aggregation
 
 #### Optimization
 
 [Adaptive Federated Optimization](https://arxiv.org/abs/2003.00295v5)
+
 **FedAdam** — [Adaptive Federated Optimization using Adam (FedAdam)](https://arxiv.org/abs/2003.00295)
 
 #### Multi-Task Learning
