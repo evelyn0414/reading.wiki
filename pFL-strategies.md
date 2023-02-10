@@ -44,6 +44,8 @@ FedALA — [FedALA: Adaptive Local Aggregation for Personalized Federated Learni
 FedFomo — [Personalized Federated Learning with First Order Model Optimization](https://openreview.net/forum?id=ehJqJQk9cw) ICLR 2021
 * client download multiple models from server and approximate weights for aggregation
 
+FedPHP — [FedPHP: Federated Personalization with Inherited Private Models](https://link.springer.com/chapter/10.1007/978-3-030-86486-6_36) ECML PKDD 2021
+
 FedAMP — [Personalized **Cross-Silo** Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 
 APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
