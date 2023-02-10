@@ -21,6 +21,10 @@ Ditto — [Ditto: Fair and robust federated learning through personalization](ht
 
 Fed-health — [Fed-health: A federated transfer learning framework for wearable healthcare](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9076082)
 
+### Meta-learning
+
+Per-FedAvg — [Personalized Federated Learning with Theoretical Guarantees: A Model-Agnostic Meta-Learning Approach](https://proceedings.neurips.cc/paper/2020/hash/24389bfe4fe2eba8bf9aa9203a44cdad-Abstract.html) NeurIPS 2020
+
 ### Multi-Task Learning
 MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 
