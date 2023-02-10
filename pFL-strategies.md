@@ -12,6 +12,10 @@ Ditto — [Ditto: Fair and robust federated learning through personalization](ht
 
 ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human Activity Recognition](https://dl.acm.org/doi/pdf/10.1145/3458864.3467681)
 
+### Transfer Learning
+
+Fed-health — [Fed-health: A federated transfer learning framework for wearable healthcare](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9076082)
+
 ### Personalized-aggregation-based pFL (cross-silo)
 
 FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
