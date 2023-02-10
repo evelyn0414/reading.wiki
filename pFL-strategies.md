@@ -57,5 +57,6 @@ APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federate
 ### Feature (representation) 
 
 FedPer — [Federated Learning with Personalization Layers](https://arxiv.org/pdf/1912.00818.pdf)
-
+* base + personalization layer
 FedRep — [Exploiting Shared Representations for Personalized Federated Learning](http://proceedings.mlr.press/v139/collins21a.html) ICML 2021
+* shared data representation across clients and unique local heads for each client
