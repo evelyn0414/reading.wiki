@@ -5,14 +5,17 @@ survey — [Towards Personalized Federated Learning](https://ieeexplore.ieee.org
 
 FedBN — [FedBN: Federated Learning on non-IID Features via Local Batch Normalization](https://openreview.net/forum?id=6YEQUn0QICG) ICLR 2021
 
+* keep local BN layers 
+
 FedAP — [FedAP: Adaptive Personalization in Federated Learning for Non-IID Data](https://arxiv.org/pdf/2112.00734.pdf)
+
+* upon FedBN: calculate similarity pairwise matrix as weights, single model for each client in server aggregation
 
 ### Regularization-based pFL
 
 pFedMe — [Personalized Federated Learning with Moreau Envelopes](https://papers.nips.cc/paper/2020/hash/f4f1f13c8289ac1b1ee0ff176b56fc60-Abstract.html) NeurIPS 2020
 
 Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021 [code](https://github.com/litian96/ditto)
-
 
 
 ### Transfer Learning
