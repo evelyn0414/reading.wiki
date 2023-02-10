@@ -26,8 +26,11 @@ MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 
 ### User clustering
 
+[Three Approaches for Personalization with Applications to Federated Learning](https://arxiv.org/pdf/2002.10619.pdf) | [code](https://github.com/sheetalreddy/Three-Approaches-for-Personalization-with-Applications-to-FederatedLearning)
+
 ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human Activity Recognition](https://dl.acm.org/doi/pdf/10.1145/3458864.3467681)
 
+ClusteredFL — [Clustered federated learning: Model- agnostic distributed multitask optimization under privacy constraints](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9174890)
 
 ### Personalized aggregation
 
