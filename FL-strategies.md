@@ -24,5 +24,4 @@
 
 **FedAdam** — [Adaptive Federated Optimization using Adam (FedAdam)](https://arxiv.org/abs/2003.00295)
 
-#### Multi-Task Learning
-**MOCHA** — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
+
