@@ -30,7 +30,7 @@ ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human
 ### Multi-Task Learning
 MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 
-### Personalized-aggregation-based pFL (cross-silo)
+### Personalized aggregation
 
 APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.13461.pdf)
 * three models for each client: global, local and personalized mixture of global and local models with an $\alpha$
@@ -38,9 +38,9 @@ APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.1
 
 FedALA — [FedALA: Adaptive Local Aggregation for Personalized Federated Learning](https://arxiv.org/pdf/2212.01197.pdf) | [code](https://github.com/TsingZ0/FedALA)
 * 
-FedAMP — [Personalized Cross-Silo Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
-
+FedAMP — [Personalized **Cross-Silo** Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
 APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
+FedFomo — [Personalized Federated Learning with First Order Model Optimization](https://openreview.net/forum?id=ehJqJQk9cw) ICLR 2021
 
 ### Feature (representation) -based pFL
 
