@@ -13,15 +13,18 @@ pFedMe — [Personalized Federated Learning with Moreau Envelopes](https://paper
 
 Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021 [code](https://github.com/litian96/ditto)
 
-### User clustering
 
-ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human Activity Recognition](https://dl.acm.org/doi/pdf/10.1145/3458864.3467681)
 
 ### Transfer Learning
 
 Fed-health — [Fed-health: A federated transfer learning framework for wearable healthcare](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9076082)
 
-#### Multi-Task Learning
+
+### User clustering
+
+ClusterFL — [ClusterFL: A Similarity-Aware Federated Learning System for Human Activity Recognition](https://dl.acm.org/doi/pdf/10.1145/3458864.3467681)
+
+### Multi-Task Learning
 MOCHA — [Federated Multi-Task Learning](https://arxiv.org/pdf/1705.10467.pdf)
 
 ### Personalized-aggregation-based pFL (cross-silo)
