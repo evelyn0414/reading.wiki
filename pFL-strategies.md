@@ -37,12 +37,16 @@ APFL — [Adaptive Personalized Federated Learning](https://arxiv.org/pdf/2003.1
 * adaptively update the alpha using gradient descent | [code](https://github.com/MLOPTPSU/FedTorch/blob/b58da7408d783fd426872b63fbe0c0352c7fa8e4/fedtorch/comms/utils/flow_utils.py#L240)
 
 FedALA — [FedALA: Adaptive Local Aggregation for Personalized Federated Learning](https://arxiv.org/pdf/2212.01197.pdf) | [code](https://github.com/TsingZ0/FedALA)
-* 
-FedAMP — [Personalized **Cross-Silo** Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
-APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
-FedFomo — [Personalized Federated Learning with First Order Model Optimization](https://openreview.net/forum?id=ehJqJQk9cw) ICLR 2021
+* adaptively learning element-wise aggregation weights
 
-### Feature (representation) -based pFL
+FedFomo — [Personalized Federated Learning with First Order Model Optimization](https://openreview.net/forum?id=ehJqJQk9cw) ICLR 2021
+* client download multiple models from server and approximate weights for aggregation
+
+FedAMP — [Personalized **Cross-Silo** Federated Learning on non-IID Data](https://ojs.aaai.org/index.php/AAAI/article/view/16960) AAAI 2021
+
+APPLE — [Adapt to Adaptation: Learning Personalization for Cross-Silo Federated Learning](https://www.ijcai.org/proceedings/2022/301) IJCAI 2022
+
+### Feature (representation) 
 
 FedPer — [Federated Learning with Personalization Layers](https://arxiv.org/pdf/1912.00818.pdf)
 
