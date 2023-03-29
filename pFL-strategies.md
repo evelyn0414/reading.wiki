@@ -16,7 +16,9 @@ FedAP — [FedAP: Adaptive Personalization in Federated Learning for Non-IID Dat
 pFedMe — [Personalized Federated Learning with Moreau Envelopes](https://papers.nips.cc/paper/2020/hash/f4f1f13c8289ac1b1ee0ff176b56fc60-Abstract.html) NeurIPS 2020
 
 Ditto — [Ditto: Fair and robust federated learning through personalization](https://proceedings.mlr.press/v139/li21h.html) ICML 2021 [code](https://github.com/litian96/ditto)
-* in each round train the global model and train the student model with regularisation similar to FedProx.
+* Each client keep a global model (for aggregation and regularization) and a local model (for personalization)
+* In each round train the global model first, and train the local model with regularization similar to FedProx.
+
 
 ### Transfer Learning
 
