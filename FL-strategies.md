@@ -10,7 +10,7 @@ FD and FAug — [Communication-Efficient On-Device Machine Learning: Federated D
 * FAug does data augmentation by running a GAN to locally reproduce the data samples of all devices (require uploading local samples)
 * FD exchanges not the model parameters but the per-label model output, and see mean model output as teacher's output for distillation
 
-FedBE - [FedBE: Making Bayesian Model Ensemble Applicable to Federated Learning](https://openreview.net/forum?id=dgtpE6gKjHn)
+FedBE - [FedBE: Making Bayesian Model Ensemble Applicable to Federated Learning](https://openreview.net/forum?id=dgtpE6gKjHn) | [code](https://github.com/hongyouc/fedbe)
 * Fit a distribution on S locally trained models, and sample M global models in addition to FedAvg and the local models -> in total an ensemble of S + M + 1 models
 * Knowledge distillation on the unlabelled server dataset, from the ensemble to the new global model
 
