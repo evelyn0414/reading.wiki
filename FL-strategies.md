@@ -10,6 +10,10 @@ FD and FAug — [Communication-Efficient On-Device Machine Learning: Federated D
 * FAug does data augmentation by running a GAN to locally reproduce the data samples of all devices (require uploading local samples)
 * FD exchanges not the model parameters but the per-label model output, and see mean model output as teacher's output for distillation
 
+FedBE - [FedBE: Making Bayesian Model Ensemble Applicable to Federated Learning](https://openreview.net/forum?id=dgtpE6gKjHn)
+* Fit a distribution on S locally trained models, and sample M global models in addition to FedAvg and the local models -> in total an ensemble of S + M + 1 models
+* Knowledge distillation on the unlabelled server dataset, from the ensemble to the new global model
+
 ### Fairness
 q-FedAvg — [Fair Resource Allocation in Federated Learning](https://arxiv.org/pdf/1905.10497.pdf) | [code](https://github.com/litian96/fair_flearn)
 * q in objective tunes the amount of fairness: $q=0$ -> previous, $q=\infty$ -> maximum fairness
