@@ -1,8 +1,8 @@
-## Bayesian
+### Bayesian
 
 BNN
 
-## Frequentist
+### Frequentist
 
 MC-Dropout
 * an implicit ensemble of multiple stochastic forward passes
