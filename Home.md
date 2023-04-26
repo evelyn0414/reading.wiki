@@ -9,4 +9,6 @@
 
 ### Uncertainty
 
+[uncertainty](https://github.com/evelyn0414/reading/wiki/uncertainty)
+
 ### Social computing
