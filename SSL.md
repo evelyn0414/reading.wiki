@@ -9,8 +9,8 @@ SimCLR — [A Simple Framework for Contrastive Learning of Visual Representation
 
 BYOL - [Bootstrap Your Own Latent
 A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper_files/paper/2020/file/f3ada80d5c4ee70142b17b8192b2958e-Paper.pdf) NeurIPS 2020
-*
-*
+* not contrastive, done without negative pairs
+* iteratively update the representations, use exponential history mean network as the target
 
 
 ### Health domain
