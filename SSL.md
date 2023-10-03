@@ -17,10 +17,14 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 ### Health domain
 
 #### Time series
+
 **Neighborhood-based**
+
 NCL - [Neighborhood Contrastive Learning Applied to Online Patient Monitoring](https://proceedings.mlr.press/v139/yeche21a/yeche21a.pdf) ICML 2021 | [code](https://github.com/ratschlab/ncl)
 
 TNC - [Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding](https://arxiv.org/pdf/2106.00750.pdf) ICLR 2021 | [code](https://github.com/sanatonek/TNC_representation_learning)
+
+
 
 Step2Heart
 
