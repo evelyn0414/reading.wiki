@@ -2,10 +2,11 @@ Patterns - Dimitris
 
 review Chowdhury et al.
 
-### Contrastive learning
+### Vision
 
 SimCLR — [A Simple Framework for Contrastive Learning of Visual Representations](https://proceedings.mlr.press/v119/chen20j/chen20j.pdf) ICML 2020 | [code](https://github.com/google-research/simclr)
-* a two-network training method for visual representations, which maximizes agreement between differently transformed views of the same sample via a contrastive cosine similarity loss in the latent space.
+* contrastive learning with cropping and color as augmentations
+* maximizes agreement between differently transformed views of the same sample via a contrastive cosine similarity loss in the latent space
 
 BYOL - [Bootstrap Your Own Latent
 A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper_files/paper/2020/file/f3ada80d5c4ee70142b17b8192b2958e-Paper.pdf) NeurIPS 2020
@@ -15,6 +16,7 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 
 ### Health domain
 
+#### Time series
 NCL - [Neighborhood Contrastive Learning Applied to Online Patient Monitoring](https://proceedings.mlr.press/v139/yeche21a/yeche21a.pdf) ICML 2021 | [code](https://github.com/ratschlab/ncl)
 
 TNC - [Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding](https://arxiv.org/pdf/2106.00750.pdf) ICLR 2021 | [code](https://github.com/sanatonek/TNC_representation_learning)
