@@ -14,6 +14,14 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 * iteratively update the representations, use exponential history mean network as the target
 
 
+### Audio
+
+BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474)
+* employed normalization and augmentations to modify BYOL for audio SSL
+* might be useful: lots of parameters mentioned in the paper
+
+
+
 ### Health domain
 
 #### Time series
