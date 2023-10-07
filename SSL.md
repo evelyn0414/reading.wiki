@@ -13,8 +13,17 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 * not contrastive, done without negative pairs
 * iteratively update the representations, use exponential history mean network as the target
 
+Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction](https://proceedings.mlr.press/v139/zbontar21a/zbontar21a.pdf) PMLR | [code](https://github.com/facebookresearch/barlowtwins)
+*
+
 
 ### Audio
+
+survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/patterns/pdf/S2666-3899(22)00241-0.pdf) Patterns Review 2022
+* 
+
+COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021
+*
 
 BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474)
 * employed normalization and augmentations to modify BYOL for audio SSL
