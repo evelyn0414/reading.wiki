@@ -13,6 +13,6 @@
 
 ### SSL
 
-[SSL](https://github.com/evelyn0414/reading/wiki/SSL)
+[SSL](https://github.com/evelyn0414/reading/wiki/SSL) and LLM-related
 
 ### Social computing
