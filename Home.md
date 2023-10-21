@@ -15,4 +15,8 @@
 
 [SSL](https://github.com/evelyn0414/reading/wiki/SSL) and LLM-related
 
+### Disease Progression
+
+[Progression](https://github.com/evelyn0414/reading/wiki/progression) 
+
 ### Social computing
