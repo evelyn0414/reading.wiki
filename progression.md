@@ -19,7 +19,7 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 [ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) 
 * 结合了之前分开有用过的attention和time-aware, added time interval to the attention
 
-SSL-based
+### SSL-based
 [Modeling Disease Progression In Retinal OCTs With Longitudinal Self-Supervised Learning](https://arxiv.org/pdf/1910.09420) 19年一个workshop
 * dataset: 3308 scans from 221 patients
 * pretext task: predict the time interval between two scan images of the same patient
