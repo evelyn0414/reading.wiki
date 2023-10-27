@@ -15,3 +15,6 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 ### COX
 
 ### LSTM
+
+[ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) 
+* 
