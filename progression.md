@@ -12,16 +12,19 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 <img width="992" alt="image" src="https://github.com/evelyn0414/reading/assets/61721952/1a47efdf-ab15-48ee-b51a-9d589fbd040b">
 
 
-### COX
+### COX-based
 
 [Optimizing Survival Analysis of XGBoost for Ties to Predict Disease Progression of Breast Cancer](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9091245)
+* method: EXSA XGBoost + Cox
+* data: 12119 breast cancer patients
+* task: risk score,
 
 ### LSTM
 
 [ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) 
 * 结合了之前分开有用过的attention和time-aware, added time interval to the attention
 
-### SSL-based
+### SSL-based (not very high quality tho)
 [Modeling Disease Progression In Retinal OCTs With Longitudinal Self-Supervised Learning](https://arxiv.org/pdf/1910.09420) 19年一个workshop
 * dataset: 3308 scans from 221 patients
 * pretext task: predict the time interval between two scan images of the same patient
