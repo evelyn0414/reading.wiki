@@ -14,6 +14,8 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 
 ### COX
 
+[Optimizing Survival Analysis of XGBoost for Ties to Predict Disease Progression of Breast Cancer](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9091245)
+
 ### LSTM
 
 [ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) 
