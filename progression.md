@@ -17,7 +17,7 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 [Optimizing Survival Analysis of XGBoost for Ties to Predict Disease Progression of Breast Cancer](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9091245)
 * method: EXSA XGBoost + Cox
 * data: 12119 breast cancer patients
-* task: risk score,
+* task: risk score, grouping
 
 ### LSTM
 
