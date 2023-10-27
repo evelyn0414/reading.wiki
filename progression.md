@@ -26,7 +26,7 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 * transfer task: intermediate state -> advanced stage ? by adding a classifier and fine-tune
 
 [Self-Supervised Pretraining and Transfer Learning Enable
-Flu and COVID-19 Predictions in Small Mobile Sensing Datasets](https://proceedings.mlr.press/v209/merrill23a/merrill23a.pdf) Conference on Health, Inference, and Learning (CHIL) 2023 | [code](https://github.com/behavioral-data/FluStudy)
+Flu and COVID-19 Predictions in Small Mobile Sensing Datasets](https://proceedings.mlr.press/v209/merrill23a/merrill23a.pdf) Conference on Health, Inference, and Learning (CHIL) 2023 | [code](https://github.com/behavioral-data/FluStudy) [data](https://www.synapse.org/#!Synapse:syn22803188/wiki/609492) on request
 * dataset: Homekit Flu Monitoring Study: 591k user-days of Fitbit data, 5196 participants, 6 months
 * pretext task: same user, reconstruct data, predict Domain Inspired Features (best!)
 * transfer task: infer positive / symptoms
