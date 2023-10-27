@@ -24,7 +24,13 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 [ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) 
 * 结合了之前分开有用过的attention和time-aware, added time interval to the attention
 
-### SSL-based (not very high quality tho)
+### SSL-based 
+[Longitudinal self-supervised learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184636/pdf/nihms-1695311.pdf) 
+* dataset: neuroimaging of Alzheimer (2641 of 811 patients) and alcohol dependence (1499 of 274+329)
+* Factor disentanglement: one dimension can be explained by a specific factor (brain age), invariant to other factors (e.g. gender, ethnicity)`
+<img width="838" alt="Screenshot 2023-10-27 at 18 08 13" src="https://github.com/evelyn0414/reading/assets/61721952/473ccda1-c586-46c2-a9f1-f1996beb7f6f">
+
+
 [Modeling Disease Progression In Retinal OCTs With Longitudinal Self-Supervised Learning](https://arxiv.org/pdf/1910.09420) 19年一个workshop
 * dataset: 3308 scans from 221 patients
 * pretext task: predict the time interval between two scan images of the same patient
