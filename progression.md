@@ -24,3 +24,9 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 * dataset: 3308 scans from 221 patients
 * pretext task: predict the time interval between two scan images of the same patient
 * transfer task: intermediate state -> advanced stage ? by adding a classifier and fine-tune
+
+[Self-Supervised Pretraining and Transfer Learning Enable
+Flu and COVID-19 Predictions in Small Mobile Sensing Datasets] Conference on Health, Inference, and Learning (CHIL) 2023
+* dataset: Homekit Flu Monitoring Study: 591k user-days of Fitbit data, 5196 participants, 6 months
+* pretext task: same user, reconstruct data, predict Domain Inspired Features (best!)
+* transfer task: infer positive / symptoms
