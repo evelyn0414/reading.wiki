@@ -23,7 +23,7 @@ survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/pattern
 * 
 
 COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021 | Google | [code](https://github.com/google-research/google-research/tree/master/cola)
-*
+* same audio as positive pair, others in batch as negative
 
 BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474) | [code](https://github.com/nttcslab/byol-a)
 * employed normalization and augmentations to modify BYOL for audio SSL
