@@ -22,7 +22,7 @@ Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction]
 survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/patterns/pdf/S2666-3899(22)00241-0.pdf) Patterns Review 2022
 * 
 
-COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021
+COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021 | Google | [code](https://github.com/google-research/google-research/tree/master/cola)
 *
 
 BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474) | [code](https://github.com/nttcslab/byol-a)
