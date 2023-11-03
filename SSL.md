@@ -25,7 +25,7 @@ survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/pattern
 COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021
 *
 
-BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474)
+BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio Representation](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9534474) | [code](https://github.com/nttcslab/byol-a)
 * employed normalization and augmentations to modify BYOL for audio SSL
 * might be useful: lots of parameters mentioned in the paper
 
