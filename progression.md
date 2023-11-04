@@ -14,6 +14,11 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 
 ### COX-based
 
+Cox Survival model [Youtube](https://www.youtube.com/watch?v=aETMUW_TWV0&list=PLqzoL9-eJTNDdnKvep_YHIwk2AMqHhuJ0&index=8)
+* combination of Kaplan miler and exponential model
+* assume that hazard changes over time, but hazard ratio is proportional
+* can only estimate hazard ratio of factors, cannot predict survival itself
+
 [Optimizing Survival Analysis of XGBoost for Ties to Predict Disease Progression of Breast Cancer](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9091245)
 * method: EXSA XGBoost + Cox, based on selected features
 * data: 12119 breast cancer patients
