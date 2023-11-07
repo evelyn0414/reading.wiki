@@ -28,9 +28,9 @@ Neural ODE [Neural Ordinary Differential Equations](https://proceedings.neurips.
 * better than RNN because: 1. more efficient 2. better at irregular time series
 * add ODE solver in the forward propagation
 
-ODE2VAE [ODE2VAE: Deep generative second order ODEs with Bayesian neural networks]
+ODE2VAE [ODE2VAE: Deep generative second order ODEs with Bayesian neural networks] NeurIPS 2019 
 
-GRU-ODE [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time series]
+GRU-ODE-Bayes [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time series] NeurIPS 2019 [code](https://github.com/edebrouwer/gru_ode_bayes)
 
 [Integrating Expert ODEs into Neural ODEs: Pharmacology and Disease Progression](https://proceedings.neurips.cc/paper/2021/file/5ea1649a31336092c05438df996a3e59-Paper.pdf) NeurIPS 2021 | [code](https://github.com/ZhaozhiQIAN/Hybrid-ODE-NeurIPS-2021)
 * combine (explainable but limited) expert knowledge with ML latent representative power
