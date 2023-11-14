@@ -2,7 +2,14 @@ random reading notes
 
 ## lung sounds
 
-crackles and wheezes and so on 
+* Normal lung sound spans in the frequency range 100– 1000 Hz and is devoid of any discrete peaks
+* Adventitious sounds
+  * Wheezes: continuous sound having a musical character, characterized by periodic waveforms with a dominant frequency usually over 100 Hz and with a duration of >= 100 ms, common sign of obstructive lung disease
+  * Crackles: discontinuous, explosive and transient; less than 20 ms, and frequency content typically is wide
+  * Stridors: very loud wheezes, consequence of a morphologic or dynamic obstruction in larynx or trachea, characterized by a prominent peak at about 1000 Hz.
+  * Squawks: short inspiratory wheezes that occur primarily in restrictive lung diseases; always occur along with crackles, often begin with a crackle; duration rarely exceeds 400 ms; assumed to originate from oscillation of small airways after sudden opening, and their timing seems to depend on the transpulmonary pressure in a similar manner as in crackles.
+  * Rhonchi: often have a low-pitched, rattling, rumbling or bubbling quality; may even sound similar to wheezes on occasion; may have an even more liquid sound than either wheezes or crackles, but could also sound dry; dominant frequency of less than 200 Hz.
+  * examples
 [https://hawaiicopd.org/lung-sounds/](https://hawaiicopd.org/lung-sounds/)￼
 
 Kandaswamy, 2004
