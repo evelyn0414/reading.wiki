@@ -25,4 +25,7 @@ Bardou, 2018
 * CNN outperforms traditional ML with features
 * CNN structure
 
+Grønnesby
+* Feature Extraction for Crackle Detection: 
+
 ##
