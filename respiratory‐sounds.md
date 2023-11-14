@@ -21,4 +21,8 @@ Kandaswamy, 2004
 Sengupta, 2016
 * cepstral-based statistical features
 
+Bardou, 2018
+* CNN outperforms traditional ML with features
+* CNN structure
+
 ##
