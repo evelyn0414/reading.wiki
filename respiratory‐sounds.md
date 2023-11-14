@@ -19,7 +19,7 @@ Kandaswamy, 2004
 <img width="1237" alt="image" src="https://github.com/evelyn0414/reading/assets/61721952/68320688-7060-45f3-9d7e-99ad95b5b460">
 
 Sengupta, 2016
-* cepstral-based statistical features
+* 5 cepstral-based statistical features, including LFCC and MFCC
 
 Bardou, 2018
 * CNN outperforms traditional ML with features
