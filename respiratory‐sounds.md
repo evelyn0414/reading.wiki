@@ -35,4 +35,5 @@ Jaclyn A Smith, 2006
 * spectrogram showing and illustrating interruptions, wheezes, etc
 
 Feature Extraction for the Differentiation of Dry and Wet Cough Sounds (a master thesis)
+* Common characteristics of both dry and wet cough signals were explained
 * The first feature extraction algorithm computes the number of peaks of the energy envelope of the cough signals and the second feature extraction algorithm extracts the power ratio of the two frequency bands of the second phase of the cough signals.
