@@ -32,3 +32,4 @@ Grønnesby
 Jaclyn A Smith, 2006
 * Healthcare professionals are actually poor at making diagnoses base on cough sounds.
 * Cough is the commonest symptom for which patients seek medical advice.
+* spectrogram showing and illustrating interruptions, wheezes, etc
