@@ -43,3 +43,5 @@ Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease
 * a general framework for cough sound analysis( automatic cough segmentation + feature extraction + classification design)
 * three evidence-based features (variance, kurtosis, and zero crossing irregularity) + an additional feature developed (rate of decay)
 * **cough sounds surprisingly had better performance than lung sound auscultation** alone, but had significantly lower performance compared to our clinical questionnaire or peak flow meter test
+* focusing on voluntary coughs
+* moderate performance, comparable or better to lung sounds, however not as good as (and cannot improve) questionnaire or flow meter
