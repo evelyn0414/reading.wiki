@@ -33,3 +33,6 @@ Jaclyn A Smith, 2006
 * Healthcare professionals are actually poor at making diagnoses base on cough sounds.
 * Cough is the commonest symptom for which patients seek medical advice.
 * spectrogram showing and illustrating interruptions, wheezes, etc
+
+Feature Extraction for the Differentiation of Dry and Wet Cough Sounds (a master thesis)
+* The first feature extraction algorithm computes the number of peaks of the energy envelope of the cough signals and the second feature extraction algorithm extracts the power ratio of the two frequency bands of the second phase of the cough signals.
