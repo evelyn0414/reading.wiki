@@ -30,10 +30,16 @@ Grønnesby
 
 ##  cough sounds
 Jaclyn A Smith, 2006
-* Healthcare professionals are actually poor at making diagnoses base on cough sounds.
+* Healthcare professionals are actually poor at making diagnoses base on cough sounds; they are more used to breathing sounds.
 * Cough is the commonest symptom for which patients seek medical advice.
 * spectrogram showing and illustrating interruptions, wheezes, etc
 
 Feature Extraction for the Differentiation of Dry and Wet Cough Sounds (a master thesis)
 * Common characteristics of both dry and wet cough signals were explained
 * The first feature extraction algorithm computes the number of peaks of the energy envelope of the cough signals and the second feature extraction algorithm extracts the power ratio of the two frequency bands of the second phase of the cough signals.
+
+
+Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease
+* a general framework for cough sound analysis( automatic cough segmentation + feature extraction + classification design)
+* three evidence-based features (variance, kurtosis, and zero crossing irregularity) + an additional feature developed (rate of decay)
+* **cough sounds surprisingly had better performance than lung sound auscultation** alone, but had significantly lower performance compared to our clinical questionnaire or peak flow meter test
