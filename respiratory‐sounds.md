@@ -45,3 +45,7 @@ Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease，2017
 * **cough sounds surprisingly had better performance than lung sound auscultation** alone, but had significantly lower performance compared to our clinical questionnaire or peak flow meter test
 * focusing on voluntary coughs
 * moderate performance, comparable or better to lung sounds, however not as good as (and cannot improve) questionnaire or flow meter
+
+[Detection of covid-19 from joint time and frequency analysis of speech, breathing and cough audio](https://ieeexplore.ieee.org/abstract/document/9746015/) ICASSP 2022
+* fusion three modalities, using time-frequency features (spectrogram, mfcc)
+* ablation on three modalities as well as dropping frequency domain
