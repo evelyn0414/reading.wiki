@@ -49,3 +49,21 @@ Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease，2017
 [Detection of covid-19 from joint time and frequency analysis of speech, breathing and cough audio](https://ieeexplore.ieee.org/abstract/document/9746015/) ICASSP 2022
 * fusion three modalities, using time-frequency features (spectrogram, mfcc)
 * ablation on three modalities as well as dropping frequency domain
+
+### Covid-19 Sounds
+Brown et al., KDD20
+* handcrafted feature + VGGish, of breathing and coughing, with LR/SVM classifier
+* different combination of modalities for different tasks
+
+Xia et al., NeurIPS 2021, datasets and benchmarks
+* fine-tuned VGGish best, 3modality/cough best
+
+Dang et al., 2022, longitudinal disease progression prediction
+* GRU to predict current status and disease trajectory, no future forcasting
+
+Dang et al., Interspeech 2022, semi-supervised learning Fixmatch
+* Supervised training for labelled samples + weakly augmented spectrograms output as pseudo label for strongly augmented spectrograms
+
+Dang et al., KDD 2023, Conditional Neural ODE for progression forecasting
+* forecast multiple steps in the future
+* encoder (fit distribution and then sample, using fc) before latent ODE and decoder (fc) after
