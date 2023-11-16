@@ -67,3 +67,4 @@ Dang et al., Interspeech 2022, semi-supervised learning Fixmatch
 Dang et al., KDD 2023, Conditional Neural ODE for progression forecasting
 * forecast multiple steps in the future
 * encoder (fit distribution and then sample, using fc) before latent ODE and decoder (fc) after
+* outperforming RNN and transformer
