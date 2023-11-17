@@ -3,7 +3,7 @@ random reading notes
 |   Dataset   | Year | Country | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
 | :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: | :----------: |
 |    ICBHI    | 2017 | Greece, Portugal |   6898 (126)   | Lung sounds | Stethoscope， Microphone | **Cycle-level**: crackle, wheeze; **subject-level**: COPD, LRTI, URTI | Expert-label |
-| RespiratoryDatabase@TR  | 2020 | Turkey | 504 (42) | lung sounds | Stethoscope 12 channel | COPD 0-4 | Expert-label |
+| Respiratory Database @TR  | 2020 | Turkey | 504 (42) | lung sounds | Stethoscope 12 channel | COPD 0-4 | Expert-label |
 | Stethoscope (KAUH) | 2021 | Jordan |   336 (112)    | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, crackle, wheeze; **subject-level**: asthma, COPD, BRON, pneumonia, heart failure, lung fibrosis | Expert-label |
 | HF Lung V1  | 2021 | Taiwan |   9765 (279)   | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, wheeze, stridor, rhonchus, DAS; **subject-level**: acute respiratory failure, COPD, pneumonia, and so on | Expert-label |
 | HF Lung V2  | 2022 |  |   13957 (300) |             |                          |                                                              |              |
