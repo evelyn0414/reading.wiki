@@ -1,5 +1,22 @@
 random reading notes
 
+|   Dataset   | Year | Country | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
+| :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: | :----------: |
+|    ICBHI    | 2017 | Greece, Portugal |   6898 (126)   | Lung sounds | Stethoscope， Microphone | **Cycle-level**: crackle, wheeze; **subject-level**: COPD, LRTI, URTI | Expert-label |
+| RespiratoryDatabase@TR  | 2020 | Turkey | 504 (42) | lung sounds | Stethoscope 12 channel | COPD 0-4 | Expert-label |
+| Stethoscope (KAUH) | 2021 | Jordan |   336 (112)    | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, crackle, wheeze; **subject-level**: asthma, COPD, BRON, pneumonia, heart failure, lung fibrosis | Expert-label |
+| HF Lung V1  | 2021 | Taiwan |   9765 (279)   | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, wheeze, stridor, rhonchus, DAS; **subject-level**: acute respiratory failure, COPD, pneumonia, and so on | Expert-label |
+| HF Lung V2  | 2022 |  |   13957 (300) |             |                          |                                                              |              |
+|      SPRSound      | 2022 | China | 9089 (292)    | Lung sounds |       Stethoscope        | **Cycle-level**: *Normal*, *Rhonchi*, *Wheeze*, *Stridor*, *Coarse Crackle*, *Fine Crackle*, and *Wheeze & Crackle*; **record-level**: CAS, DAS, poor quality; **subject-level**: asthma, bronchitis, pneumonia (non-severe), pneumonia (severe), and other | Expert-label |
+| Pulmonary Sound | 2022 | India | 532 (unknown) |             |                          | Normal/sick;  Crepitation (C), Normal (N), Rhonchi (R) and Wheezing (W) | Expert-label |
+
+|   Dataset   | Year | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
+| :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: |
+|  Pertussis  | 2016 |    38 (38)     |    Cough    | Microphone  |                Pertussis, asthma, croup, BRON                | Self-report  |
+|   Pfizer    | 2018 | 6593 (unknown) |    Audio    | Microphone  |               contains diseased sounds (coughing and sneezing)               |     BMAT     |
+| ESC-50 + FADKaggle2018 | 2021 | 40+273 | Cough |                          | cough |              |
+| EPFL multimodal | 2023 | 1440 (15) | Audio w noise (cough, breath, laugh, throat clearing) | 2 Microphone + IMU | 4300 Cough events | semi-automatic |
+
 ## lung sounds
 
 * Normal lung sound spans in the frequency range 100– 1000 Hz and is devoid of any discrete peaks
@@ -28,16 +45,6 @@ Bardou, 2018
 Grønnesby
 * Feature Extraction for Crackle Detection
 
-### Datasets
-
-|   Dataset   | Year | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
-| :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: |
-|    ICBHI    | 2017 |   6898 (126)   | Lung sounds | Stethoscope， Microphone | Cycle-level: crackle, wheeze; subject-level: COPD, LRTI, URTI | Expert-label |
-| Stethoscope | 2021 |   336 (112)    | Lung sounds | Stethoscope | Cycle-level: inhalation, exhalation, crackle, wheeze; subject-level: asthma, COPD, BRON, pneumonia, heart failure, lung fibrosis | Expert-label |
-| HF Lung V1  | 2021 |   9765 (279)   | Lung sounds | Stethoscope | Cycle-level: inhalation, exhalation, wheeze, stridor, rhonchus, DAS; subject-level: acute respiratory failure, COPD, pneumonia, and so on | Expert-label |
-| HF Lung V2  | 2022 |   13,957 (300) | Lung sounds | Stethoscope |                                                              |              |
-|             |      |                |             |             |                                                              |              |
-
 ##  cough sounds
 Jaclyn A Smith, 2006
 * Healthcare professionals are actually poor at making diagnoses base on cough sounds; they are more used to breathing sounds.
@@ -59,14 +66,6 @@ Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease，2017
 [Detection of covid-19 from joint time and frequency analysis of speech, breathing and cough audio](https://ieeexplore.ieee.org/abstract/document/9746015/) ICASSP 2022
 * fusion three modalities, using time-frequency features (spectrogram, mfcc)
 * ablation on three modalities as well as dropping frequency domain
-
-|   Dataset   | Year | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
-| :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: |
-|  Pertussis  | 2016 |    38 (38)     |    Cough    | Microphone  |                Pertussis, asthma, croup, BRON                | Self-report  |
-|    ICBHI    | 2017 |   6898 (126)   | Lung sounds | Stethoscope， Microphone | Cycle-level: crackle, wheeze; subject-level: COPD, LRTI, URTI | Expert-label |
-|             |      |                |    |   |                                                    |              |
-|   Pfizer    | 2018 | 6593 (unknown) |    Audio    | Microphone  |               Presence of respiratory sicknes                |     BMAT     |
-|           |      |                |             |                          |                                                              |              |
 
 ### Covid-19 Sounds
 Brown et al., KDD20
