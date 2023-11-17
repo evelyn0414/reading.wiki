@@ -56,10 +56,12 @@ Feature Extraction for the Differentiation of Dry and Wet Cough Sounds (a master
 
 
 Use of Cough Sounds for Diagnosis and Screening of Pulmonary Disease，2017
+* 54 patients + 33 HC, voluntary cough 
+* also collected: auscultation, clinical questionnaire, and peak flow meter, full pulmonary function test (gold standard)
 * a general framework for cough sound analysis( automatic cough segmentation + feature extraction + classification design)
-* three evidence-based features (variance, kurtosis, and zero crossing irregularity) + an additional feature developed (rate of decay)
+  * three evidence-based features (variance, kurtosis, and zero crossing irregularity) + an additional feature developed (rate of decay)
 * **cough sounds surprisingly had better performance than lung sound auscultation** alone, but had significantly lower performance compared to our clinical questionnaire or peak flow meter test
-* focusing on voluntary coughs
+
 * moderate performance, comparable or better to lung sounds, however not as good as (and cannot improve) questionnaire or flow meter
 
 [Detection of covid-19 from joint time and frequency analysis of speech, breathing and cough audio](https://ieeexplore.ieee.org/abstract/document/9746015/) ICASSP 2022
