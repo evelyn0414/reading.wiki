@@ -7,7 +7,7 @@ random reading notes
 | Stethoscope (KAUH) | 2021 | Jordan |   336 (112)    | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, crackle, wheeze; **subject-level**: asthma, COPD, BRON, pneumonia, heart failure, lung fibrosis | Expert-label |
 | HF Lung V1 [V2] | 2021 [2022] | Taiwan |   9765 (279)  [13957 (300)] | Lung sounds | Stethoscope | **Cycle-level**: inhalation, exhalation, wheeze, stridor, rhonchus, DAS; **subject-level**: acute respiratory failure, COPD, pneumonia, and so on | Expert-label |
 |      SPRSound      | 2022 | China | 9089 (292)    | Lung sounds |       Stethoscope        | **Cycle-level**: *Normal*, *Rhonchi*, *Wheeze*, *Stridor*, *Coarse Crackle*, *Fine Crackle*, and *Wheeze & Crackle*; **record-level**: CAS, DAS, poor quality; **subject-level**: asthma, bronchitis, pneumonia (non-severe), pneumonia (severe), and other | Expert-label |
-| Pulmonary Sound | 2022 | India | 532 (unknown) |             |                          | Normal/sick;  Crepitation (C), Normal (N), Rhonchi (R) and Wheezing (W) | Expert-label |
+| Pulmonary Sound | 2022 | India | 532 (unknown) |  Lung sounds |       Stethoscope     | Normal/sick;  Crepitation (C), Normal (N), Rhonchi (R) and Wheezing (W) | Expert-label |
 
 |   Dataset   | Year | #Sam. (#Sub.)  |   Sounds    |   Device    |                    Respiratory conditions                    |  Annotation  |
 | :---------: | :--: | :------------: | :---------: | :---------: | :----------------------------------------------------------: | :----------: |
