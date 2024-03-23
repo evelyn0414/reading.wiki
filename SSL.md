@@ -28,7 +28,10 @@ BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio
 * employed normalization and augmentations to modify BYOL for audio SSL
 * might be useful: lots of parameters mentioned in the paper
 
-
+CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.mlr.press/v130/al-tahan21a/al-tahan21a.pdf) AISTATS 2021 [code](https://github.com/haideraltahan/CLAR)
+* time-frequency audio features is better than 1D; no contrast between them
+* semi-supervised: using supervised CE and contrastive learning CL simultaneously while training
+* baseline: CE, SupCon, SimCLR
 
 ### Health domain
 
@@ -76,5 +79,4 @@ CLIP - [Learning Transferable Visual Models From Natural Language Supervision](h
 CLAP - [Learning audio concepts from natural language supervision](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10095889) Microsoft ICASSP2023 [code](https://github.com/microsoft/CLAP)
 * Zero-Shot, Frozen, Finetuning evaluation都做了
 * downstream: sound event classification, speech emotion recognition
-
 
