@@ -100,4 +100,11 @@ CLAP - [Learning audio concepts from natural language supervision](https://ieeex
 * Zero-Shot, Frozen, Finetuning evaluation都做了
 * downstream: sound event classification, speech emotion recognition
 
-MedCip 
+MedCLIP - 
+* two challenges:
+    1. Limited medical paired data, mostly only label, no reports
+    2. False negatives. Different pairs can be similar.
+* method: Decouple Image-Text Pairs with Medical Knowledge Extractor: map label/report to a vector of 14 entities using MetaMap
+* differentiate samples via their semantic similarities, and define similarity soft targets, a Semantic Matching Loss
+* 那我们直接用symptom的向量算similarity试一下呢？
+
