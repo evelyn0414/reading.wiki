@@ -16,7 +16,6 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction](https://proceedings.mlr.press/v139/zbontar21a/zbontar21a.pdf) PMLR | [code](https://github.com/facebookresearch/barlowtwins)
 *
 
-
 ### Audio
 
 survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/patterns/pdf/S2666-3899(22)00241-0.pdf) Patterns Review 2022
@@ -52,3 +51,30 @@ Step2Heart
 SelfHAR 
 
 CLOCS
+
+### Using additional information
+
+[Supervised contrastive learning](https://proceedings.neurips.cc/paper/2020/file/d89a66c7c80a29b1bdbab0f2a1a94af8-Paper.pdf) NIPS2020 [code](https://github.com/google-research/google-research/tree/master/supcon) google
+* 
+
+[Contrastive learning of heart and lung sounds for label-efficient diagnosis](https://www.sciencedirect.com/science/article/pii/S2666389921002671) Patterns [code](https://github.com/stanfordmlgroup/selfsupervised-lungandheartsounds/blob/main/utils/loss.py) Stanford + Harvard
+* 用metadata (sex, age, recording location)来进行positive和negative sample 的选择, supervised contrastive loss
+* diagnosing heart and lung diseases through heart and lung sound recordings
+* linear(representation evaluation) 和finetuning (initialization evaluation) 都evaluate了
+
+[Weakly Supervised Contrastive Learning](https://arxiv.org/abs/2110.04770) ICCV2021 [code](https://github.com/mingkai-zheng/WCL)
+* first head: instance discrimination, infoNCE (NT-Xent) loss
+* second head: weak label based on the connected component labeling process, supervised contrastive loss
+
+
+#### combining language models / LLM
+
+CLIP - [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/pdf/2103.00020.pdf) ICLR2021 openAI [open implementation](https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/loss.py#L66)
+* 同时train text和vision encoder， 让同一对pair的相似 其他的不相似 
+* 问题：有false negative pairs
+
+CLAP - [Learning audio concepts from natural language supervision](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10095889) Microsoft ICASSP2023 [code](https://github.com/microsoft/CLAP)
+* Zero-Shot, Frozen, Finetuning evaluation都做了
+* downstream: sound event classification, speech emotion recognition
+
+
