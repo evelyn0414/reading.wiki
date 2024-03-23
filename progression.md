@@ -14,8 +14,12 @@ Cox Survival model [Youtube](https://www.youtube.com/watch?v=aETMUW_TWV0&list=PL
 
 T-LSTM
 
-[Recurrent neural networks for multivariate time series with missing values]. Scientific reports 2018.
-* Imputation-based: GRU-Simple and GRU-D
+主要是EHR data, MIMIC-III
+
+[Recurrent neural networks for multivariate time series with missing values](https://www.nature.com/articles/s41598-018-24271-9). Scientific reports 2018.
+* 增加了mask和interval信息，告诉模型missingness的信息，之前的工作只用了一个。
+* 进一步修改了GRU unit，加入了trainable decay
+* 思考：我们不管GRU，这些信息是不是也可以用来修改其他模型？比如feed给transformer之类的模型做为一个positional embedding/prompt？
 
 [ATTAIN: Attention-based Time-Aware LSTM Networks for Disease Progression Modeling](https://www.ijcai.org/proceedings/2019/0607.pdf) IJCAI-19
 * 结合了之前分开有用过的attention和time-aware, added time interval to the attention
@@ -37,14 +41,29 @@ GRU-ODE-Bayes [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time 
 
 <img width="992" alt="image" src="https://github.com/evelyn0414/reading/assets/61721952/1a47efdf-ab15-48ee-b51a-9d589fbd040b">
 
+[Artificial intelligence-enabled detection and assessment of Parkinson’s disease using nocturnal breathing signals](https://www.nature.com/articles/s41591-022-01932-x) - nature medicine 2022
+* breath encoder: 8 residual blocks + 3 recurrent layers
+* PD encoder: attention layer to aggregate to global representation
+* classifier / severity predictor
+* used multitask learning in training, auxiliary task of predicting qEEG
+* domain invariant transfer learning: domain adversarial training of two sources in breath encoder, two discriminators for two classes
+   * 还加了distribution calibration， ensemble of four calibrated models??
+* for severity predictor, added a consistency loss on predictions of different nights for the same subject.
+* 好复杂好多方法的叠加。。。
 
 
 ### SSL-based 
+
+[Unsupervised Learning of Disease Progression Models](https://people.csail.mit.edu/dsontag/papers/WanSonWan_kdd14.pdf) - KDD 2014
+* markov model, data of EHR on COPD patients
+
 [Longitudinal self-supervised learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8184636/pdf/nihms-1695311.pdf) 
 * dataset: neuroimaging of Alzheimer (2641 of 811 patients) and alcohol dependence (1499 of 274+329)
 * Factor disentanglement: one dimension can be explained by a specific factor (brain age), invariant to other factors (e.g. gender, ethnicity)`
 <img width="838" alt="Screenshot 2023-10-27 at 18 08 13" src="https://github.com/evelyn0414/reading/assets/61721952/473ccda1-c586-46c2-a9f1-f1996beb7f6f">
-* added a cosine loss while training auto-encoder
+* added a cosine loss while training auto-encoder, encourage the difference of two time steps to be in the certain direction
+* evaluated both frozen and fine-tuning
+* 思考：对于多个factor适用吗？对于并非单向的progression适用吗？
 
 [Modeling Disease Progression In Retinal OCTs With Longitudinal Self-Supervised Learning](https://arxiv.org/pdf/1910.09420) 19年一个workshop
 * dataset: 3308 scans from 221 patients
