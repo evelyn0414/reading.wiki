@@ -100,7 +100,7 @@ CLAP - [Learning audio concepts from natural language supervision](https://ieeex
 * Zero-Shot, Frozen, Finetuning evaluation都做了
 * downstream: sound event classification, speech emotion recognition
 
-MedCLIP - 
+MedCLIP - [MedCLIP: Contrastive Learning from Unpaired Medical Images and Text](https://arxiv.org/pdf/2210.10163.pdf) EMNLP2022
 * two challenges:
     1. Limited medical paired data, mostly only label, no reports
     2. False negatives. Different pairs can be similar.
