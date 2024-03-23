@@ -16,6 +16,12 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction](https://proceedings.mlr.press/v139/zbontar21a/zbontar21a.pdf) PMLR | [code](https://github.com/facebookresearch/barlowtwins)
 *
 
+[Contrastive Clustering](https://arxiv.org/pdf/2009.09687.pdf) AAAI2021 [code](https://github.com/Yunfan-Li/Contrastive-Clustering/tree/main)
+* 每个feature dimension对应一个cluster，（在他们的任务中）对应一个class
+* 两部分contrastive loss：instance-level 和cluster-level，让cluster之间不同
+* 矩阵的row是instance的representation，column可以看成cluster的representation (distribution on the dataset)
+* 是不是可以用这个方法来让每个feature dimension包含不同的信息？能有更明显的cluster？
+
 ### Audio
 
 survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/patterns/pdf/S2666-3899(22)00241-0.pdf) Patterns Review 2022
@@ -32,6 +38,10 @@ CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.ml
 * time-frequency audio features is better than 1D; no contrast between them
 * semi-supervised: using supervised CE and contrastive learning CL simultaneously while training
 * baseline: CE, SupCon, SimCLR
+
+[Multi-Format Contrastive Learning of Audio Representations](https://arxiv.org/pdf/2103.06508.pdf) Google Deepmind | Self-Supervised Learning for Speech and Audio Processing Workshop @ NeurIPS 2020
+* similar to time-frequency consistency
+* maximizing the agreement between the raw audio and its spectral representation
 
 ### Health domain
 
@@ -57,8 +67,8 @@ CLOCS
 
 ### Using additional information
 
-[Supervised contrastive learning](https://proceedings.neurips.cc/paper/2020/file/d89a66c7c80a29b1bdbab0f2a1a94af8-Paper.pdf) NIPS2020 [code](https://github.com/google-research/google-research/tree/master/supcon) google
-* 
+[Supervised contrastive learning](https://proceedings.neurips.cc/paper/2020/file/d89a66c7c80a29b1bdbab0f2a1a94af8-Paper.pdf) NIPS2020 [code](https://github.com/google-research/google-research/tree/master/supcon) [pytorch](https://github.com/HobbitLong/SupContrast) google
+
 
 [Contrastive learning of heart and lung sounds for label-efficient diagnosis](https://www.sciencedirect.com/science/article/pii/S2666389921002671) Patterns [code](https://github.com/stanfordmlgroup/selfsupervised-lungandheartsounds/blob/main/utils/loss.py) Stanford + Harvard
 * 用metadata (sex, age, recording location)来进行positive和negative sample 的选择, supervised contrastive loss
@@ -69,6 +79,16 @@ CLOCS
 * first head: instance discrimination, infoNCE (NT-Xent) loss
 * second head: weak label based on the connected component labeling process, supervised contrastive loss
 
+#### Lung sounds
+
+[Patch-Mix Contrastive Learning with Audio Spectrogram Transformer on Respiratory Sound Classification](https://arxiv.org/pdf/2305.14032.pdf) InterSpeech 2023 [code](https://github.com/raymin0223/patch-mix_contrastive_learning/blob/main/method/patchmix_cl.py)
+* architecture: Audio Spectrogram Transformer (AST)
+* mixup patches and contrast similarity of both
+
+[Stethoscope-guided Supervised Contrastive Learning] ICASSP 2024
+* promoting similarity in the same class, 包括不同domain的
+* stop-gradient of target representation proves useful
+* 其实还是supcon？
 
 #### combining language models / LLM
 
@@ -80,3 +100,4 @@ CLAP - [Learning audio concepts from natural language supervision](https://ieeex
 * Zero-Shot, Frozen, Finetuning evaluation都做了
 * downstream: sound event classification, speech emotion recognition
 
+MedCip 
