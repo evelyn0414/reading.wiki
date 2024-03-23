@@ -61,7 +61,8 @@ GRU-ODE-Bayes [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time 
 * dataset: neuroimaging of Alzheimer (2641 of 811 patients) and alcohol dependence (1499 of 274+329)
 * Factor disentanglement: one dimension can be explained by a specific factor (brain age), invariant to other factors (e.g. gender, ethnicity)`
 <img width="838" alt="Screenshot 2023-10-27 at 18 08 13" src="https://github.com/evelyn0414/reading/assets/61721952/473ccda1-c586-46c2-a9f1-f1996beb7f6f">
-* added a cosine loss while training auto-encoder, encourage the difference of two time steps to be in the certain direction
+* added a cosine loss while training auto-encoder, encourage the difference of two time steps （same patient） to be in the certain direction —— brain age
+* focus on within-subject change, dealing with patient heterogeneity
 * evaluated both frozen and fine-tuning
 * 思考：对于多个factor适用吗？对于并非单向的progression适用吗？
 
