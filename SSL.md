@@ -27,6 +27,17 @@ Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction]
 survey - [Audio Self-supervised Learning: A Survey](https://www.cell.com/patterns/pdf/S2666-3899(22)00241-0.pdf) Patterns Review 2022
 * 
 
+Wav2vec (2.0) - Facebook
+* Audio wave based contrastive learning (CNN first)
+* contrast between before transformer and after transformer 
+
+HuBERT - Facebook 2021
+* predict K-means clustering sudo label
+
+BigSSL-CAP 2022 Google
+Wav2vec loss on mel-spectrogram
+
+
 COLA - [Contrastive learning of general-purpose audio representations](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413528) ICASSP 2021 | Google | [code](https://github.com/google-research/google-research/tree/master/cola)
 * same audio as positive pair, others in batch as negative
 
@@ -36,12 +47,22 @@ BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio
 
 CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.mlr.press/v130/al-tahan21a/al-tahan21a.pdf) AISTATS 2021 [code](https://github.com/haideraltahan/CLAR)
 * time-frequency audio features is better than 1D; no contrast between them
-* semi-supervised: using supervised CE and contrastive learning CL simultaneously while training
+* **semi-supervised**: using supervised CE and contrastive learning CL simultaneously while training
 * baseline: CE, SupCon, SimCLR
 
 [Multi-Format Contrastive Learning of Audio Representations](https://arxiv.org/pdf/2103.06508.pdf) Google Deepmind | Self-Supervised Learning for Speech and Audio Processing Workshop @ NeurIPS 2020
 * similar to time-frequency consistency
 * maximizing the agreement between the raw audio and its spectral representation
+
+[SSAST: Self-Supervised Audio Spectrogram Transformer](https://arxiv.org/pdf/2110.09784) AAAI 2022 | MIT
+* joint discriminative and generative masked spectrogram patch modeling using unlabeled audio from AudioSet and Librispeech
+* two MLP heads for contrastive/reconstruction
+
+[MAE-AST: Masked Autoencoding Audio Spectrogram Transformer](https://www.isca-archive.org/interspeech_2022/baade22_interspeech.pdf) Interspeech 2022 | [code](https://github.com/YuanGongND/ssast)
+* improve upon SSAST in efficiency and outperform
+
+Audio-MAE [Masked Autoencoders that Listen](https://openreview.net/pdf?id=MAMOi89bOL)  | Meta & CMU | NeurIPS 2022 | [code](https://github.com/facebookresearch/AudioMAE)
+
 
 ### Health domain
 
