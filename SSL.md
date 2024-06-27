@@ -45,6 +45,10 @@ BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio
 * employed normalization and augmentations to modify BYOL for audio SSL
 * might be useful: lots of parameters mentioned in the paper
 
+M2D - [Masked Modeling Duo: Learning Representations by Encouraging Both Networks to Model the Input](https://arxiv.org/pdf/2210.14648)
+* MAE in the way of BYOL
+* Maximize the similarity between masked ground truth (from target network) and generated patches (predictor on online network)
+
 CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.mlr.press/v130/al-tahan21a/al-tahan21a.pdf) AISTATS 2021 [code](https://github.com/haideraltahan/CLAR)
 * time-frequency audio features is better than 1D; no contrast between them
 * **semi-supervised**: using supervised CE and contrastive learning CL simultaneously while training
@@ -63,28 +67,10 @@ CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.ml
 
 Audio-MAE [Masked Autoencoders that Listen](https://openreview.net/pdf?id=MAMOi89bOL)  | Meta & CMU | NeurIPS 2022 | [code](https://github.com/facebookresearch/AudioMAE)
 
+uaMix-MAE [uaMix-MAE: Efficient Tuning of Pretrained Audio Transformers with Unsupervised Audio Mixtures](https://arxiv.org/pdf/2403.09579)
+* use contrastive learning to tune MAE pretrained model, with the idea from CV [contrastive tuning](https://arxiv.org/pdf/2304.10520)
+* employ mixup to enhance the efficiency, using less unlabeled data in CL
 
-### Health domain
-
-#### Time series
-
-**Neighborhood-based**
-
-NCL - [Neighborhood Contrastive Learning Applied to Online Patient Monitoring](https://proceedings.mlr.press/v139/yeche21a/yeche21a.pdf) ICML 2021 | [code](https://github.com/ratschlab/ncl)
-
-TNC - [Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding](https://arxiv.org/pdf/2106.00750.pdf) ICLR 2021 | [code](https://github.com/sanatonek/TNC_representation_learning)
-
-[Self-Supervised Pretraining and Transfer Learning Enable
-Flu and COVID-19 Predictions in Small Mobile Sensing Datasets](https://proceedings.mlr.press/v209/merrill23a/merrill23a.pdf) Conference on Health, Inference, and Learning (CHIL) 2023 | [code](https://github.com/behavioral-data/FluStudy) [data](https://www.synapse.org/#!Synapse:syn22803188/wiki/609492) on request
-* dataset: Homekit Flu Monitoring Study: 591k user-days of Fitbit data, 5196 participants, 6 months
-* pretext task: same user, reconstruct data, predict Domain Inspired Features (best!)
-* transfer task: infer positive / symptoms
-
-Step2Heart
-
-SelfHAR 
-
-CLOCS
 
 ### Using additional information
 
@@ -129,3 +115,24 @@ MedCLIP - [MedCLIP: Contrastive Learning from Unpaired Medical Images and Text](
 * differentiate samples via their semantic similarities, and define similarity soft targets, a Semantic Matching Loss
 * 那我们直接用symptom的向量算similarity试一下呢？
 
+### Health domain
+
+#### Time series
+
+**Neighborhood-based**
+
+NCL - [Neighborhood Contrastive Learning Applied to Online Patient Monitoring](https://proceedings.mlr.press/v139/yeche21a/yeche21a.pdf) ICML 2021 | [code](https://github.com/ratschlab/ncl)
+
+TNC - [Unsupervised Representation Learning for Time Series with Temporal Neighborhood Coding](https://arxiv.org/pdf/2106.00750.pdf) ICLR 2021 | [code](https://github.com/sanatonek/TNC_representation_learning)
+
+[Self-Supervised Pretraining and Transfer Learning Enable
+Flu and COVID-19 Predictions in Small Mobile Sensing Datasets](https://proceedings.mlr.press/v209/merrill23a/merrill23a.pdf) Conference on Health, Inference, and Learning (CHIL) 2023 | [code](https://github.com/behavioral-data/FluStudy) [data](https://www.synapse.org/#!Synapse:syn22803188/wiki/609492) on request
+* dataset: Homekit Flu Monitoring Study: 591k user-days of Fitbit data, 5196 participants, 6 months
+* pretext task: same user, reconstruct data, predict Domain Inspired Features (best!)
+* transfer task: infer positive / symptoms
+
+Step2Heart
+
+SelfHAR 
+
+CLOCS
