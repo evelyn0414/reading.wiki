@@ -46,8 +46,8 @@ BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio
 * might be useful: lots of parameters mentioned in the paper
 
 M2D - [Masked Modeling Duo: Learning Representations by Encouraging Both Networks to Model the Input](https://arxiv.org/pdf/2210.14648) | [code](https://github.com/nttcslab/m2d)
-* MAE in the way of BYOL
-* Maximize the similarity between masked ground truth (from target network) and generated patches (predictor on online network)
+* MAE in the way of BYOL (non reconstruction, let the masked and unmasked input has the same representation directly)
+* Maximize the similarity between masked ground truth (from target network) and generated patches (p + online network)
 
 CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.mlr.press/v130/al-tahan21a/al-tahan21a.pdf) AISTATS 2021 [code](https://github.com/haideraltahan/CLAR)
 * time-frequency audio features is better than 1D; no contrast between them
@@ -71,7 +71,7 @@ ATST [Self-Supervised Audio Teacher-Student Transformer for Both Clip-Level and 
 
 Audio-MAE [Masked Autoencoders that Listen](https://openreview.net/pdf?id=MAMOi89bOL)  | Meta & CMU | NeurIPS 2022 | [code](https://github.com/facebookresearch/AudioMAE)
 
-uaMix-MAE [uaMix-MAE: Efficient Tuning of Pretrained Audio Transformers with Unsupervised Audio Mixtures](https://arxiv.org/pdf/2403.09579) | [code](https://github.com/PLAN-Lab/uamix-MAE)
+[uaMix-MAE: Efficient Tuning of Pretrained Audio Transformers with Unsupervised Audio Mixtures](https://arxiv.org/pdf/2403.09579) | [code](https://github.com/PLAN-Lab/uamix-MAE)
 * use contrastive learning to tune MAE pretrained model, with the idea from CV [contrastive tuning](https://arxiv.org/pdf/2304.10520)
 * employ mixup to enhance the efficiency, using less unlabeled data in CL
 
