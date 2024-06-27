@@ -45,7 +45,7 @@ BYOL-Audio - [BYOL for Audio: Self-Supervised Learning for General-Purpose Audio
 * employed normalization and augmentations to modify BYOL for audio SSL
 * might be useful: lots of parameters mentioned in the paper
 
-M2D - [Masked Modeling Duo: Learning Representations by Encouraging Both Networks to Model the Input](https://arxiv.org/pdf/2210.14648)
+M2D - [Masked Modeling Duo: Learning Representations by Encouraging Both Networks to Model the Input](https://arxiv.org/pdf/2210.14648) | [code](https://github.com/nttcslab/m2d)
 * MAE in the way of BYOL
 * Maximize the similarity between masked ground truth (from target network) and generated patches (predictor on online network)
 
@@ -58,6 +58,10 @@ CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.ml
 * similar to time-frequency consistency
 * maximizing the agreement between the raw audio and its spectral representation
 
+ATST [Self-Supervised Audio Teacher-Student Transformer for Both Clip-Level and Frame-Level Tasks](https://arxiv.org/pdf/2306.04186) | [code](https://github.com/Audio-WestlakeU/audiossl)
+* Teacher-student (BYOL architecture), 
+* Clip+Frame, combine together through distillation
+
 [SSAST: Self-Supervised Audio Spectrogram Transformer](https://arxiv.org/pdf/2110.09784) AAAI 2022 | MIT
 * joint discriminative and generative masked spectrogram patch modeling using unlabeled audio from AudioSet and Librispeech
 * two MLP heads for contrastive/reconstruction
@@ -67,7 +71,7 @@ CLAR - [Contrastive Learning of Auditory Representations](https://proceedings.ml
 
 Audio-MAE [Masked Autoencoders that Listen](https://openreview.net/pdf?id=MAMOi89bOL)  | Meta & CMU | NeurIPS 2022 | [code](https://github.com/facebookresearch/AudioMAE)
 
-uaMix-MAE [uaMix-MAE: Efficient Tuning of Pretrained Audio Transformers with Unsupervised Audio Mixtures](https://arxiv.org/pdf/2403.09579)
+uaMix-MAE [uaMix-MAE: Efficient Tuning of Pretrained Audio Transformers with Unsupervised Audio Mixtures](https://arxiv.org/pdf/2403.09579) | [code](https://github.com/PLAN-Lab/uamix-MAE)
 * use contrastive learning to tune MAE pretrained model, with the idea from CV [contrastive tuning](https://arxiv.org/pdf/2304.10520)
 * employ mixup to enhance the efficiency, using less unlabeled data in CL
 
