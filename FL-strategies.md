@@ -27,3 +27,8 @@ FedBuff — [Federated Learning with Buffered Asynchronous Aggregation](https://
 FedOpt — [Adaptive Federated Optimization](https://arxiv.org/pdf/2003.00295v5.pdf)
 * FedAdam, FedYogi and FedAdagrad
 
+### federated SSL
+
+Orchestra 
+* exploits the federation’s hierarchy to orchestrate a distributed clustering task
+
