@@ -14,7 +14,8 @@ A New Approach to Self-Supervised Learning](https://proceedings.neurips.cc/paper
 * iteratively update the representations, use exponential history mean network as the target
 
 Barlow twins - [Barlow twins: Self-supervised learning via redundancy reduction](https://proceedings.mlr.press/v139/zbontar21a/zbontar21a.pdf) PMLR | [code](https://github.com/facebookresearch/barlowtwins)
-*
+* similar to BYOL, but target is the cross-relation matrix, push it towards identity matrix
+
 
 [Contrastive Clustering](https://arxiv.org/pdf/2009.09687.pdf) AAAI2021 [code](https://github.com/Yunfan-Li/Contrastive-Clustering/tree/main)
 * 每个feature dimension对应一个cluster，（在他们的任务中）对应一个class
