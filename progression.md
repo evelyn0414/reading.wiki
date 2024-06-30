@@ -52,7 +52,7 @@ GRU-ODE-Bayes [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time 
 * 好复杂好多方法的叠加。。。
 
 
-### SSL-based 
+### SSL-based longitudinal modeling
 
 [Unsupervised Learning of Disease Progression Models](https://people.csail.mit.edu/dsontag/papers/WanSonWan_kdd14.pdf) - KDD 2014
 * markov model, data of EHR on COPD patients
@@ -70,3 +70,6 @@ GRU-ODE-Bayes [GRU-ODE-Bayes: Continuous modeling of sporadically-observed time 
 * dataset: 3308 scans from 221 patients
 * pretext task: predict the time interval between two scan images of the same patient
 * transfer task: intermediate state -> advanced stage ? by adding a classifier and fine-tune
+
+[Generative Time Series Models with Interpretable Latent Processes for Complex Disease Trajectories](https://openreview.net/pdf?id=tiqs7trqcC) NeurIPS workshop 2023 on Deep Generative Models for Health
+* disentangle the latent space, method based on VAE (a group of related works disentangling VAE)
