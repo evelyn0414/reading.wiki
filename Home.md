@@ -13,7 +13,7 @@
 
 ### SSL
 
-[SSL](https://github.com/evelyn0414/reading/wiki/SSL) and LLM-related
+[SSL](https://github.com/evelyn0414/reading/wiki/SSL) and [LLM-related](https://github.com/evelyn0414/reading/wiki/LLM)
 
 ### Disease Progression
 
