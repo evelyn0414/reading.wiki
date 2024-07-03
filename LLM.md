@@ -1,4 +1,4 @@
-PneumoLLM
+[PneumoLLM: Harnessing the Power of Large Language Model for Pneumoconiosis Diagnosis](https://arxiv.org/pdf/2312.03490)
 
 * Input: Chest Radiography
 * Method: finetuning adaptors
