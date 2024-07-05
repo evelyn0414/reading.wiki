@@ -1,3 +1,4 @@
+### Health-related
 [PneumoLLM: Harnessing the Power of Large Language Model for Pneumoconiosis Diagnosis](https://arxiv.org/pdf/2312.03490)
 
 * Input: Chest Radiography
@@ -21,3 +22,7 @@
 * context-enhanced prompts, domain knowledge + user information
 * compared 10 LLMs, compared size of training data needed
 
+### method
+[AutoLoRa: An Automated Robust Fine-Tuning Framework](https://openreview.net/pdf?id=09xFexjhqE)  ICLR 2024 | [code](https://github.com/GodXuxilie/RobustSSL_Benchmark/tree/main/Finetuning_Methods/AutoLoRa)
+* challenge: divergence between adversarial and natural objectives
+* introduce a low-rank (LoRa) branch that disentangles RFT into two distinct components: optimizing natural objectives via the LoRa branch and adversarial objectives via the feature extractor
