@@ -55,3 +55,11 @@ Q-Former [BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image En
   1. vision-language representation learning, learn visual representations more relevant to the text
   2. vision-to-language generative learning, connect the output to a frozen LLM and train
 * further: PEFT the full model or PEFT the Q-former or both
+
+adaptor
+
+(linear) projection 
+
+mapping network (Pengi)
+
+Flamingo (Gated X-attn layers)
